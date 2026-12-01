@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revenue — Mitos Pensionne</title>
+    <link rel="icon" href="logo.svg?v=2" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="logo-180.png?v=2">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="revenue.css">
+</head>
+<body>
+    <header id="shell" class="shell"></header>
+
+    <main class="page page-narrow">
+        <div class="page-head page-head-row">
+            <h1>Revenue</h1>
+            <button class="btn btn-quiet" id="clearBtn">Clear log</button>
+        </div>
+        <dl class="totals">
+            <div class="is-main"><dt>Total revenue</dt><dd class="num" id="statRevenue">—</dd></div>
+            <div><dt>From rooms</dt><dd class="num" id="statRooms">—</dd></div>
+            <div><dt>From orders</dt><dd class="num" id="statOrders">—</dd></div>
+            <div><dt>Sessions</dt><dd class="num" id="statSessions">—</dd></div>
+        </dl>
+        <div id="revenueList"></div>
+    </main>
+
+    <script src="firebase.js"></script>
+    <script src="app.js"></script>
+    <script src="revenue.js"></script>
+</body>
+</html>

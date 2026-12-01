@@ -1,0 +1,7 @@
+.login { display: grid; place-items: center; padding: 24px; }
+.login-box { width: 100%; max-width: 360px; padding: 40px 32px 32px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+.login-box img { display: block; margin: 0 auto 18px; }
+.login-box h1 { text-align: center; font-size: 26px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 26px; }
+.login-box form { display: flex; flex-direction: column; gap: 14px; }
+.login-box .btn { min-height: 46px; }
+.login-error { color: var(--red-dark); background: var(--red-bg); border-radius: var(--radius-sm); padding: 10px 14px; font-size: 14px; }

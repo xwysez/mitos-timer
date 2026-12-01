@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prices — Mitos Pensionne</title>
+    <link rel="icon" href="logo.svg?v=2" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="logo-180.png?v=2">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="prices.css">
+</head>
+<body>
+    <header id="shell" class="shell"></header>
+
+    <main class="page page-narrow">
+        <div class="page-head">
+            <h1>Room prices</h1>
+            <p>Saved prices appear on every device. Guests already checked in keep the price they started with.</p>
+        </div>
+        <form id="pricesForm" novalidate>
+            <table class="prices">
+                <thead>
+                    <tr><th scope="col">Room</th><th scope="col">3 hours</th><th scope="col">8 hours</th><th scope="col">12 hours</th><th scope="col">Extra hour</th></tr>
+                </thead>
+                <tbody id="pricesBody"></tbody>
+            </table>
+            <div class="save-bar" id="saveBar" hidden>
+                <span id="saveText" role="status"></span>
+                <button class="btn" type="button" id="discardBtn">Discard</button>
+                <button class="btn btn-primary" id="saveBtn">Save prices</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="firebase.js"></script>
+    <script src="app.js"></script>
+    <script src="prices.js"></script>
+</body>
+</html>

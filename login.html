@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in — Mitos Pensionne</title>
+    <link rel="icon" href="logo.svg?v=2" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="logo-180.png?v=2">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body class="ready login">
+    <main class="login-box">
+        <img src="logo.svg" alt="" width="88" height="88">
+        <h1>Mitos Pensionne</h1>
+        <form id="loginForm" novalidate>
+            <label class="field">Password
+                <input class="input" type="password" id="password" autocomplete="current-password" autofocus>
+            </label>
+            <p class="login-error" id="errorMessage" role="alert" hidden></p>
+            <button class="btn btn-primary" id="loginBtn">Log in</button>
+        </form>
+    </main>
+
+    <script src="firebase.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>
